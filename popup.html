@@ -45,6 +45,21 @@
     
     <div class="footer">Gemini Web Translator</div>
   </div>
+
+  <div class="container" style="margin-top: 10px; border-top: 1px solid #3c4043; padding-top: 10px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+        <h3>自訂選單</h3>
+        <div class="io-actions">
+            <button id="importBtn" class="io-btn" title="匯入設定">匯入</button>
+            <button id="exportBtn" class="io-btn" title="匯出設定">匯出</button>
+            <input type="file" id="importInput" accept=".json" style="display: none;">
+        </div>
+    </div>
+    <div id="customMenusList" class="menus-list">
+        <!-- Dynamic menu items will be inserted here -->
+    </div>
+    <button id="addMenuBtn" class="add-btn">+ 新增選單</button>
+  </div>
   <script src="popup.js"></script>
 </body>
 </html>

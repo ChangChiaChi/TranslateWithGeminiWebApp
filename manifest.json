@@ -32,6 +32,11 @@
     {
       "matches": ["https://gemini.google.com/*"],
       "js": ["content_gemini.js"]
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_context.js"],
+      "run_at": "document_end"
     }
   ]
 }
